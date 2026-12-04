@@ -1,6 +1,6 @@
 # Olá, eu sou o Eduardo Kirk 👋
 
-Estudo Sistemas de Informação na Unilasalle-RJ (2º período, formatura prevista para dezembro de 2029) e procuro meu primeiro estágio em TI. Moro em Niterói, RJ.
+Estudo Sistemas de Informação na Unilasalle-RJ (3º período, formatura prevista para dezembro de 2029) e procuro meu primeiro estágio em TI. Moro em Niterói, RJ.
 
 ## Projetos
 
